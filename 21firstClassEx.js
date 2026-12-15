@@ -3,6 +3,7 @@
 // assigning a variable to a function
 // returning a function from another function
 // passing functions as the aurguments
+
 var a = function () {
   return "this is a function calling a!";
 };
